@@ -32,12 +32,23 @@ A simple wallet app built with React and Vite that connects to the Stellar testn
 
 4. Open your browser and go to http://localhost:5173
 
-## How to get testnet XLM
+## Screenshots
 
-After connecting your Freighter wallet, copy your public address and paste it here:
-https://friendbot.stellar.org/?addr=YOUR_ADDRESS
+### Connect Wallet
 
-This gives you free testnet XLM to test with.
+![Connect Wallet](screenshots/connectWallet.png)
+
+### Balance
+
+![Balance](screenshots/connectedWallet.png)
+
+### Send Transaction
+
+![Send Transaction](screenshots/walletApproval.png)
+
+### Transaction History
+
+![Transaction History](screenshots/transactionHistory.png)
 
 ## Built with
 
