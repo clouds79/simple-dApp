@@ -19,7 +19,7 @@ A simple wallet app built with React and Vite that connects to the Stellar testn
 
 1. Clone the repository
 
-   git clone https://github.com/YOUR_USERNAME/stellar-wallet-app.git
+   git clone https://github.com/clouds79/stellar-wallet-app.git
    cd stellar-wallet-app
 
 2. Install dependencies
