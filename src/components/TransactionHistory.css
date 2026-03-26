@@ -1,0 +1,55 @@
+.tx-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.tx-table th {
+  text-align: left;
+  background: #f0f0f0;
+  padding: 8px;
+  border-bottom: 2px solid #ddd;
+  color: #333;
+}
+
+.tx-table td {
+  padding: 7px 8px;
+  border-bottom: 1px solid #eee;
+  word-break: break-all;
+}
+
+.tx-table tr:hover {
+  background: #fafafa;
+}
+
+.tx-table a {
+  color: #2c6fad;
+  text-decoration: none;
+}
+
+.tx-table a:hover {
+  text-decoration: underline;
+}
+
+.success-cell {
+  color: green;
+  font-weight: bold;
+}
+
+.fail-cell {
+  color: red;
+  font-weight: bold;
+}
+
+.tx-error {
+  color: red;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.tx-empty {
+  color: #777;
+  font-size: 13px;
+  margin-top: 10px;
+}
